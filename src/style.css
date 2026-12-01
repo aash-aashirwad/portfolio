@@ -712,6 +712,48 @@
     .skill-list strong { font-size: 0.8rem; font-weight: 600; }
     .skill-list small { color: var(--faint); font-size: 0.64rem; line-height: 1.45; }
 
+    .github-panel {
+      margin-top: 20px;
+      padding: 30px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--surface);
+    }
+
+    .github-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; }
+    .github-eyebrow { margin: 0 0 8px; color: var(--accent); font-size: 0.62rem; letter-spacing: 0.08em; }
+    .github-header h3 { margin: 0; font-size: 1.35rem; font-weight: 620; letter-spacing: -0.03em; }
+    .github-summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin: 26px 0 16px; padding-top: 20px; border-top: 1px solid var(--border); }
+    .github-summary p { margin: 0; font-size: 0.78rem; font-weight: 600; }
+    .github-summary > span { color: var(--faint); font-size: 0.58rem; letter-spacing: 0.06em; }
+
+    .contribution-scroll { overflow-x: auto; padding: 4px 0 12px; scrollbar-color: var(--border-strong) transparent; scrollbar-width: thin; }
+    .contribution-content { min-width: max-content; padding: 0 4px; }
+    .contribution-months { position: relative; height: 20px; margin-left: 42px; color: var(--faint); font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 0.56rem; }
+    .contribution-months span { position: absolute; top: 0; }
+    .contribution-body { display: flex; align-items: flex-start; gap: 10px; }
+    .contribution-days { display: grid; width: 32px; flex: 0 0 32px; grid-template-rows: repeat(7, 12px); gap: 4px; color: var(--faint); font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 0.54rem; }
+    .contribution-days span { line-height: 12px; }
+    .contribution-days span:nth-child(1) { grid-row: 2; }
+    .contribution-days span:nth-child(2) { grid-row: 4; }
+    .contribution-days span:nth-child(3) { grid-row: 6; }
+    .contribution-graph { display: grid; grid-auto-columns: 12px; grid-auto-flow: column; grid-template-rows: repeat(7, 12px); gap: 4px; }
+
+    .contribution-day { width: 12px; height: 12px; border-radius: 3px; background: var(--border); }
+    .contribution-day[data-level="1"] { background: color-mix(in srgb, var(--accent) 25%, var(--surface)); }
+    .contribution-day[data-level="2"] { background: color-mix(in srgb, var(--accent) 45%, var(--surface)); }
+    .contribution-day[data-level="3"] { background: color-mix(in srgb, var(--accent) 70%, var(--surface)); }
+    .contribution-day[data-level="4"] { background: var(--accent); }
+    .contribution-graph .contribution-day { transition: outline-color 120ms ease, transform 120ms ease; }
+    .contribution-graph .contribution-day:not(.is-placeholder):hover { outline: 2px solid var(--text); outline-offset: 1px; transform: scale(1.15); }
+    .contribution-day.is-placeholder { visibility: hidden; }
+
+    .github-footer { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-top: 10px; color: var(--faint); font-size: 0.6rem; }
+    .github-footer p { margin: 0; }
+    .contribution-legend { display: flex; align-items: center; gap: 5px; }
+    .contribution-legend .contribution-day { width: 10px; height: 10px; }
+    .github-panel.has-error .contribution-scroll { display: none; }
+
     .contact-section { padding-top: 60px; }
 
     .contact-card {
@@ -858,6 +900,7 @@
       .section-heading { grid-template-columns: 1fr; gap: 18px; margin-bottom: 34px; }
       .section-intro { max-width: 580px; }
       .lab-panel { grid-template-columns: 1fr; }
+      .github-panel { padding: 24px; }
       .contact-card { padding: 38px; }
       .contact-layout { grid-template-columns: 1fr; gap: 36px; }
       .contact-copy { max-width: 620px; }
@@ -891,6 +934,10 @@
       .skill-card-header { min-height: 124px; padding: 20px; border-right: 0; border-bottom: 1px solid var(--border); }
       .skill-card .project-icon { margin-bottom: 12px; }
       .skill-list li { min-height: 88px; padding: 16px; }
+      .github-panel { padding: 20px; }
+      .github-header, .github-summary, .github-footer { align-items: flex-start; flex-direction: column; }
+      .github-header { gap: 16px; }
+      .github-summary, .github-footer { gap: 10px; }
       .contact-section { padding-top: 40px; }
       .contact-card { padding: 30px 20px; border-radius: 18px; }
       .contact-card h2 { font-size: clamp(2.35rem, 11vw, 3.4rem); }

@@ -1,3 +1,5 @@
+import { loadContributions } from './contributions';
+
 type Theme = 'light' | 'dark';
 
 const getElement = <T extends HTMLElement>(id: string): T => {
@@ -186,3 +188,5 @@ messageForm.addEventListener('submit', (event) => {
   formStatus.textContent = 'Opening your email app with your message…';
   window.location.href = `mailto:ashirbadmishra722@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
+
+void loadContributions();
