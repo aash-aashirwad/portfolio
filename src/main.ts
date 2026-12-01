@@ -1,4 +1,5 @@
 import { loadContributions } from './contributions';
+import { initializeProjectTimelines } from './project-timelines';
 
 type Theme = 'light' | 'dark';
 
@@ -190,3 +191,4 @@ messageForm.addEventListener('submit', (event) => {
 });
 
 void loadContributions();
+initializeProjectTimelines();

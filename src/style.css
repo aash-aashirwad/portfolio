@@ -592,6 +592,24 @@
     .repo-link:hover { color: var(--accent); }
     .repo-link:hover svg { transform: translate(2px, -2px); }
 
+    .project-timeline { margin: 0 0 24px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .project-timeline summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; color: var(--text); font-size: 0.74rem; font-weight: 650; cursor: pointer; list-style: none; }
+    .project-timeline summary::-webkit-details-marker { display: none; }
+    .timeline-summary-meta { display: inline-flex; align-items: center; gap: 6px; color: var(--faint); font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 0.58rem; font-weight: 400; }
+    .timeline-summary-meta svg { width: 13px; height: 13px; transition: transform 160ms ease; }
+    .project-timeline[open] summary { color: var(--accent); }
+    .project-timeline[open] .timeline-summary-meta svg { transform: rotate(180deg); }
+    .timeline-content { margin: 3px 0 14px 4px; padding-left: 18px; border-left: 1px solid var(--border-strong); }
+    .timeline-content > p { margin: 0 0 13px; color: var(--faint); font-size: 0.62rem; }
+    .timeline-list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+    .timeline-commit { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px; }
+    .timeline-commit::before { position: absolute; top: 7px; left: -21px; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); content: ""; }
+    .timeline-commit > a { overflow: hidden; color: var(--muted); font-size: 0.7rem; text-decoration: none; text-overflow: ellipsis; white-space: nowrap; }
+    .timeline-commit > a:hover { color: var(--accent); }
+    .timeline-commit-meta { display: flex; align-items: center; gap: 8px; color: var(--faint); font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 0.56rem; white-space: nowrap; }
+    .timeline-commit-meta span { color: var(--accent); }
+    .timeline-message { color: var(--faint); font-size: 0.68rem; }
+
     .lab-panel {
       position: relative;
       display: grid;
