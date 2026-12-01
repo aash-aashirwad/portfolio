@@ -94,6 +94,13 @@
             Email
           </a>
         </div>
+
+        <div class="hero-meta mono">
+          <span class="meta-label">LOCAL TIME</span>
+          <time id="local-time">--:--:-- IST</time>
+          <span class="meta-separator" aria-hidden="true">/</span>
+          <span>INDIA · UTC+5:30</span>
+        </div>
       </div>
 
       <div class="hero-visual" aria-label="Current development focus">
@@ -256,24 +263,56 @@
 
         <div class="skills-grid">
           <article class="skill-card reveal">
-            <span class="project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="m8 9-3 3 3 3M16 9l3 3-3 3M14 5l-4 14"></path></svg></span>
-            <h3>Frontend</h3>
-            <ul class="skill-list"><li>React</li><li>Next.js</li><li>JavaScript</li><li>Responsive UI</li></ul>
-          </article>
-          <article class="skill-card reveal reveal-delay">
-            <span class="project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2"></rect><rect x="3" y="14" width="18" height="6" rx="2"></rect><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"></path></svg></span>
-            <h3>Backend</h3>
-            <ul class="skill-list"><li>Node.js</li><li>PostgreSQL</li><li>Drizzle ORM</li><li>Background jobs</li></ul>
+            <div class="skill-card-header">
+              <span class="skill-index mono">01</span>
+              <span class="project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="m8 9-3 3 3 3M16 9l3 3-3 3M14 5l-4 14"></path></svg></span>
+              <h3>Frontend</h3>
+            </div>
+            <ul class="skill-list">
+              <li><strong>React</strong><small>UI library</small></li>
+              <li><strong>Next.js</strong><small>Full-stack framework</small></li>
+              <li><strong>TypeScript</strong><small>Typed JavaScript</small></li>
+              <li><strong>JavaScript</strong><small>Web language</small></li>
+            </ul>
           </article>
           <article class="skill-card reveal">
-            <span class="project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="3"></rect><path d="M9 9h6v6H9zM9 1v4M15 1v4M9 19v4M15 19v4M19 9h4M19 14h4M1 9h4M1 14h4"></path></svg></span>
-            <h3>AI / Agents</h3>
-            <ul class="skill-list"><li>Python</li><li>LangGraph</li><li>LLM APIs</li><li>Function calling</li></ul>
+            <div class="skill-card-header">
+              <span class="skill-index mono">02</span>
+              <span class="project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2"></rect><rect x="3" y="14" width="18" height="6" rx="2"></rect><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"></path></svg></span>
+              <h3>Backend</h3>
+            </div>
+            <ul class="skill-list">
+              <li><strong>Node.js</strong><small>JavaScript runtime</small></li>
+              <li><strong>PostgreSQL</strong><small>Relational database</small></li>
+              <li><strong>Drizzle ORM</strong><small>Data access</small></li>
+              <li><strong>Background jobs</strong><small>Async workflows</small></li>
+            </ul>
           </article>
-          <article class="skill-card reveal reveal-delay">
-            <span class="project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"></path><path d="m3 7 9 5 9-5M12 12v10"></path></svg></span>
-            <h3>Platform</h3>
-            <ul class="skill-list"><li>Linux</li><li>Git</li><li>Render</li><li>S3 / MinIO</li></ul>
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-index mono">03</span>
+              <span class="project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="3"></rect><path d="M9 9h6v6H9zM9 1v4M15 1v4M9 19v4M15 19v4M19 9h4M19 14h4M1 9h4M1 14h4"></path></svg></span>
+              <h3>AI / Agents</h3>
+            </div>
+            <ul class="skill-list">
+              <li><strong>Python</strong><small>Programming language</small></li>
+              <li><strong>LangGraph</strong><small>Agent orchestration</small></li>
+              <li><strong>LLM APIs</strong><small>Model integration</small></li>
+              <li><strong>Function calling</strong><small>Tool use</small></li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-index mono">04</span>
+              <span class="project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"></path><path d="m3 7 9 5 9-5M12 12v10"></path></svg></span>
+              <h3>Platform</h3>
+            </div>
+            <ul class="skill-list">
+              <li><strong>Linux</strong><small>Development environment</small></li>
+              <li><strong>Git</strong><small>Version control</small></li>
+              <li><strong>Render</strong><small>Cloud deployment</small></li>
+              <li><strong>S3 / MinIO</strong><small>Object storage</small></li>
+            </ul>
           </article>
         </div>
       </div>
@@ -282,25 +321,56 @@
     <section class="section contact-section" id="contact" aria-labelledby="contact-title">
       <div class="container">
         <div class="contact-card reveal">
-          <p class="section-label mono">04 / Get in touch</p>
-          <h2 id="contact-title">Have an idea?<br>Let's build it well.</h2>
-          <p>I'm open to freelance projects, contract work, and thoughtful collaborations. Tell me what you're working on and let's see how I can help.</p>
-          <div class="contact-actions">
-            <a class="button" href="mailto:ashirbadmishra722@gmail.com">
-              Start a conversation
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-            </a>
-            <button class="button button-secondary" id="copy-email" type="button" data-email="ashirbadmishra722@gmail.com">
-              <span id="copy-email-label">Copy email</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg>
-            </button>
+          <div class="contact-layout">
+            <div class="contact-copy">
+              <p class="section-label mono">04 / Get in touch</p>
+              <h2 id="contact-title">Have an idea?<br>Let's build it well.</h2>
+              <p>I'm open to freelance projects, contract work, and thoughtful collaborations. Tell me what you're working on and let's see how I can help.</p>
+              <div class="contact-actions">
+                <a class="button" href="mailto:ashirbadmishra722@gmail.com">
+                  Start a conversation
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                </a>
+                <button class="button button-secondary" id="copy-email" type="button" data-email="ashirbadmishra722@gmail.com">
+                  <span id="copy-email-label">Copy email</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg>
+                </button>
+              </div>
+              <div class="contact-socials">
+                <a href="https://github.com/aash-aashirwad" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://www.linkedin.com/in/ashirbad-mishra-101821216/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <a href="mailto:ashirbadmishra722@gmail.com">Direct email ↗</a>
+              </div>
+              <span id="copy-status" role="status" aria-live="polite" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;"></span>
+            </div>
+
+            <form class="message-form" id="message-form" action="mailto:ashirbadmishra722@gmail.com" method="post" enctype="text/plain">
+              <div class="form-heading">
+                <span class="mono">MESSAGE / 01</span>
+                <span class="form-status-dot" aria-hidden="true"></span>
+              </div>
+              <h3>Draft a message.</h3>
+              <div class="form-fields">
+                <label>
+                  <span>Your name</span>
+                  <input type="text" name="name" autocomplete="name" maxlength="80" placeholder="Jane Smith" required>
+                </label>
+                <label>
+                  <span>Your email</span>
+                  <input type="email" name="email" autocomplete="email" maxlength="120" placeholder="jane@example.com" required>
+                </label>
+              </div>
+              <label>
+                <span>What are you building?</span>
+                <textarea name="message" rows="4" maxlength="2000" placeholder="A little about your project, timeline, or idea..." required></textarea>
+              </label>
+              <button class="button form-submit" type="submit">
+                Draft email
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+              </button>
+              <p class="form-note" id="form-status" role="status">Opens your email app. Your message is not stored or sent automatically.</p>
+            </form>
           </div>
-          <div class="contact-socials">
-            <a href="https://github.com/aash-aashirwad" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            <a href="https://www.linkedin.com/in/ashirbad-mishra-101821216/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-            <a href="mailto:ashirbadmishra722@gmail.com">ashirbadmishra722@gmail.com</a>
-          </div>
-          <span id="copy-status" role="status" aria-live="polite" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;"></span>
         </div>
       </div>
     </section>

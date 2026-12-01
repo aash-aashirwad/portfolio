@@ -151,3 +151,38 @@ copyButton.addEventListener('click', async () => {
 });
 
 getElement<HTMLSpanElement>('current-year').textContent = String(new Date().getFullYear());
+
+const localTime = getElement<HTMLTimeElement>('local-time');
+const timeFormatter = new Intl.DateTimeFormat('en-IN', {
+  timeZone: 'Asia/Kolkata',
+  hour: '2-digit',
+  minute: '2-digit',
+  second: '2-digit',
+  hourCycle: 'h23'
+});
+
+const updateLocalTime = (): void => {
+  const now = new Date();
+  localTime.textContent = `${timeFormatter.format(now)} IST`;
+  localTime.dateTime = now.toISOString();
+};
+
+updateLocalTime();
+window.setInterval(updateLocalTime, 1000);
+
+const messageForm = getElement<HTMLFormElement>('message-form');
+const formStatus = getElement<HTMLParagraphElement>('form-status');
+
+messageForm.addEventListener('submit', (event) => {
+  event.preventDefault();
+  const formData = new FormData(messageForm);
+  const name = String(formData.get('name') ?? '').trim();
+  const email = String(formData.get('email') ?? '').trim();
+  const message = String(formData.get('message') ?? '').trim();
+  if (!name || !email || !message) return;
+
+  const subject = `Portfolio enquiry from ${name}`;
+  const body = [`Hi Ashirbad,`, '', message, '', `From: ${name}`, `Email: ${email}`].join('\n');
+  formStatus.textContent = 'Opening your email app with your message…';
+  window.location.href = `mailto:ashirbadmishra722@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+});
