@@ -231,7 +231,7 @@
     .hero::after {
       position: absolute;
       top: 14%;
-      right: -12%;
+      right: 0;
       z-index: -1;
       width: 520px;
       height: 520px;
@@ -772,6 +772,107 @@
     .contribution-legend .contribution-day { width: 10px; height: 10px; }
     .github-panel.has-error .contribution-scroll { display: none; }
 
+    .brief-section { padding-bottom: 40px; }
+
+    .brief-builder {
+      position: relative;
+      display: grid;
+      overflow: hidden;
+      grid-template-columns: minmax(0, 1.1fr) minmax(340px, 0.9fr);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .brief-builder::before {
+      position: absolute;
+      top: 0;
+      right: 12%;
+      left: 12%;
+      z-index: 2;
+      height: 1px;
+      content: "";
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      opacity: 0.75;
+    }
+
+    .brief-controls { min-width: 0; padding: 36px; }
+    .brief-builder-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; color: var(--faint); font-size: 0.59rem; letter-spacing: 0.08em; }
+    .brief-live { display: inline-flex; align-items: center; gap: 7px; color: var(--accent); text-transform: uppercase; }
+    .brief-live > span { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+
+    .brief-question { min-width: 0; margin: 0; padding: 26px 0 0; border: 0; }
+    .brief-question + .brief-question { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--border); }
+    .brief-question legend { display: flex; width: 100%; align-items: center; gap: 10px; padding: 0; font-size: 0.8rem; font-weight: 650; }
+    .brief-question-number { color: var(--accent); font-size: 0.59rem; font-weight: 400; }
+    .brief-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px; }
+    .brief-option { position: relative; min-width: 0; cursor: pointer; }
+    .brief-option input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+
+    .brief-option > span {
+      display: flex;
+      min-height: 50px;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--bg-soft);
+      color: var(--muted);
+      font-size: 0.7rem;
+      font-weight: 600;
+      line-height: 1.35;
+      text-align: center;
+      transition: border-color 160ms ease, background-color 160ms ease, color 160ms ease, transform 160ms ease;
+    }
+
+    .brief-option > span::before { width: 6px; height: 6px; flex: 0 0 6px; border: 1px solid var(--faint); border-radius: 50%; content: ""; }
+    .brief-option:hover > span { border-color: var(--border-strong); color: var(--text); transform: translateY(-2px); }
+    .brief-option input:checked + span { border-color: var(--accent); background: var(--accent-soft); color: var(--text); }
+    .brief-option input:checked + span::before { border-color: var(--accent); background: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+    .brief-option input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .brief-privacy { margin: 24px 0 0; color: var(--faint); font-size: 0.62rem; }
+
+    .brief-output {
+      position: relative;
+      min-width: 0;
+      overflow: hidden;
+      padding: 36px;
+      border-left: 1px solid var(--border);
+      background: var(--bg-soft);
+    }
+
+    .brief-output::after {
+      position: absolute;
+      top: -150px;
+      right: -120px;
+      width: 300px;
+      height: 300px;
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      content: "";
+      box-shadow: 0 0 0 38px var(--accent-soft), 0 0 0 39px var(--border);
+      opacity: 0.65;
+      pointer-events: none;
+    }
+
+    .brief-output > * { position: relative; z-index: 1; }
+    .brief-output-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; color: var(--faint); font-size: 0.55rem; letter-spacing: 0.06em; text-transform: uppercase; }
+    #brief-code { color: var(--accent); text-align: right; }
+    .brief-result h3 { max-width: 430px; margin: 36px 0 14px; font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 620; letter-spacing: -0.04em; line-height: 1.18; }
+    .brief-description { margin: 0; color: var(--muted); font-size: 0.82rem; line-height: 1.75; }
+    .brief-steps { display: grid; gap: 14px; margin: 28px 0; padding: 0; counter-reset: brief-step; list-style: none; }
+
+    .brief-steps li { display: grid; grid-template-columns: 25px minmax(0, 1fr); gap: 10px; color: var(--muted); font-size: 0.74rem; line-height: 1.55; counter-increment: brief-step; }
+    .brief-steps li::before { color: var(--accent); font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 0.58rem; content: "0" counter(brief-step); }
+    .brief-milestone { padding: 16px 18px; border: 1px solid var(--border); border-radius: 11px; background: var(--surface); }
+    .brief-milestone > span { display: block; margin-bottom: 6px; color: var(--accent); font-size: 0.56rem; letter-spacing: 0.07em; text-transform: uppercase; }
+    .brief-milestone > strong { display: block; font-size: 0.76rem; font-weight: 650; line-height: 1.5; }
+    .brief-cta { width: 100%; margin-top: 24px; }
+    .brief-cta-note { margin: 12px 0 0; color: var(--faint); font-size: 0.59rem; line-height: 1.5; text-align: center; }
+
     .contact-section { padding-top: 60px; }
 
     .contact-card {
@@ -883,6 +984,7 @@
       .skill-list li:nth-child(2n) { border-right: 0; }
       .skill-list li:nth-last-child(-n+2) { border-bottom: 0; }
       .lab-panel { gap: 34px; padding: 38px; }
+      .brief-controls, .brief-output { padding: 30px; }
       .project-bottom { align-items: flex-start; flex-direction: column; }
       .featured .project-bottom { align-items: flex-end; flex-direction: row; }
     }
@@ -919,6 +1021,8 @@
       .section-intro { max-width: 580px; }
       .lab-panel { grid-template-columns: 1fr; }
       .github-panel { padding: 24px; }
+      .brief-builder { grid-template-columns: 1fr; }
+      .brief-output { border-top: 1px solid var(--border); border-left: 0; }
       .contact-card { padding: 38px; }
       .contact-layout { grid-template-columns: 1fr; gap: 36px; }
       .contact-copy { max-width: 620px; }
@@ -947,6 +1051,11 @@
       .section { padding: 64px 0; }
       .section-heading { margin-bottom: 28px; }
       .lab-panel { gap: 30px; padding: 26px 22px; }
+      .brief-controls, .brief-output { padding: 24px 20px; }
+      .brief-output-top { flex-direction: column; gap: 7px; }
+      #brief-code { text-align: left; }
+      .brief-result h3 { margin-top: 28px; }
+      .brief-option > span { gap: 5px; padding: 9px 6px; font-size: 0.64rem; }
       .workflow-step { grid-template-columns: 34px 1fr auto; gap: 11px; padding: 14px; }
       .skill-card { grid-template-columns: 1fr; }
       .skill-card-header { min-height: 124px; padding: 20px; border-right: 0; border-bottom: 1px solid var(--border); }
