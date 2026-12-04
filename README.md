@@ -8,6 +8,7 @@ A responsive developer portfolio built with TypeScript, Vite, semantic HTML, and
 
 - Five selected projects with repository links and technology tags
 - On-demand GitHub commit timelines for public repositories
+- Automatically refreshed GitHub stars, forks, and last-update dates for public projects
 - Clear access messaging for private repositories
 - Live GitHub contribution graph with an unavailable-data fallback
 - Interactive 60-second project brief with tailored recommendations
@@ -56,17 +57,27 @@ The production site is generated in `dist/`. The build command type-checks the T
 | `npm run build` | Type-check and create the production build |
 | `npm run preview` | Preview the production build locally |
 | `npm run typecheck` | Run TypeScript checks without building |
+| `npm run update-stats` | Refresh `public/project-stats.json` from GitHub |
+
+Set `GITHUB_TOKEN` when running `update-stats` locally to use GitHub's authenticated API quota.
 
 ## Project structure
 
 ```text
 .
+├── .github/
+│   ├── dependabot.yml         Weekly npm and GitHub Actions update PRs
+│   └── workflows/             Build checks and daily project-stat updates
 ├── index.html                 Main page and site content
 ├── public/
-│   └── Ashirbad-Mishra-Resume.pdf
+│   ├── Ashirbad-Mishra-Resume.pdf
+│   └── project-stats.json     Generated GitHub repository statistics
+├── scripts/
+│   └── update-project-stats.mjs
 ├── src/
 │   ├── main.ts                Navigation, theme, contact form, and page behavior
 │   ├── project-brief.ts       Interactive client brief generator
+│   ├── project-stats.ts       GitHub repository statistics and fallback state
 │   ├── project-timelines.ts   On-demand GitHub commit histories
 │   ├── contributions.ts       GitHub contribution graph
 │   └── style.css              Themes, components, and responsive layouts
@@ -78,7 +89,7 @@ The production site is generated in `dist/`. The build command type-checks the T
 
 - **Projects and general copy:** Edit `index.html`.
 - **Project brief recommendations:** Edit the content maps in `src/project-brief.ts`.
-- **Commit timelines:** Add a `data-repository="owner/repository"` attribute to a project's `.project-timeline` element. Omit it for private repositories.
+- **Commit timelines and project stats:** Add a `data-repository="owner/repository"` attribute to a project's `.project-timeline` element. Omit it for private repositories. Run `npm run update-stats` after adding a public repository.
 - **Theme, layout, or components:** Edit `src/style.css`.
 
 ### Replace the resume
@@ -99,8 +110,16 @@ git push origin main
 
 No environment variables are required for the static site.
 
+## Repository automation
+
+- GitHub Actions runs `npm ci` and `npm run build` on pushes to `main`, pull requests, and manual workflow runs.
+- A scheduled workflow refreshes `public/project-stats.json` daily and commits only changed statistics. It can also be run manually from GitHub Actions.
+- Dependabot opens grouped weekly pull requests for npm development dependencies and weekly pull requests for GitHub Actions updates.
+- Render continues to deploy successful commits to `main` automatically.
+
 ## External data and privacy
 
+- Public project cards load the checked-in `project-stats.json` file, so visitors do not make repository-stat requests to GitHub.
 - Public project timelines request commits directly from the GitHub REST API when a visitor opens a timeline.
 - The contribution graph uses the public `github-contributions-api.jogruber.de` feed.
 - Project brief selections remain in the browser. Choosing **Use this brief** only fills the existing contact form.

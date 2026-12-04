@@ -555,6 +555,12 @@
     .project-card:not(.featured) h3 { font-size: 1.55rem; }
     .project-description { max-width: 750px; margin: 16px 0 24px; color: var(--muted); font-size: 0.92rem; line-height: 1.75; }
 
+    .project-stats { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin: -8px 0 18px; color: var(--faint); font-size: 0.61rem; letter-spacing: 0.02em; }
+    .project-stat { display: inline-flex; align-items: baseline; gap: 4px; }
+    .project-stat strong { color: var(--text); font-size: 0.7rem; font-weight: 650; }
+    .project-stats time { color: var(--muted); }
+    .project-stats.has-error { color: var(--faint); }
+
     .project-bottom {
       position: relative;
       z-index: 1;

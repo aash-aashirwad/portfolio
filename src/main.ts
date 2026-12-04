@@ -1,5 +1,6 @@
 import { loadContributions } from './contributions';
 import { initializeProjectBrief } from './project-brief';
+import { initializeProjectStats } from './project-stats';
 import { initializeProjectTimelines } from './project-timelines';
 
 type Theme = 'light' | 'dark';
@@ -192,5 +193,6 @@ messageForm.addEventListener('submit', (event) => {
 });
 
 void loadContributions();
+void initializeProjectStats();
 initializeProjectTimelines();
 initializeProjectBrief();
