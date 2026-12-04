@@ -6,7 +6,7 @@ A responsive developer portfolio built with TypeScript, Vite, semantic HTML, and
 
 ## Features
 
-- Five selected projects with repository links and technology tags
+- Three selected projects with repository links and technology tags
 - On-demand GitHub commit timelines for public repositories
 - Automatically refreshed GitHub stars, forks, and last-update dates for public projects
 - Clear access messaging for private repositories
