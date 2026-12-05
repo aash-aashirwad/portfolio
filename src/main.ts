@@ -1,4 +1,7 @@
+import { initializeArchitecture } from './architecture';
+import { initializeCommandPalette } from './command-palette';
 import { loadContributions } from './contributions';
+import { initializeExperienceAssistant } from './experience-assistant';
 import { initializeProjectBrief } from './project-brief';
 import { initializeProjectStats } from './project-stats';
 import { initializeProjectTimelines } from './project-timelines';
@@ -194,5 +197,8 @@ messageForm.addEventListener('submit', (event) => {
 
 void loadContributions();
 void initializeProjectStats();
+initializeArchitecture();
+initializeCommandPalette();
+initializeExperienceAssistant();
 initializeProjectTimelines();
 initializeProjectBrief();

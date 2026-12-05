@@ -10,6 +10,10 @@ A responsive developer portfolio built with TypeScript, Vite, semantic HTML, and
 - On-demand GitHub commit timelines for public repositories
 - Automatically refreshed GitHub stars, forks, and last-update dates for public projects
 - Clear access messaging for private repositories
+- Interactive architecture diagrams and collapsible engineering trade-offs for every project
+- Source-grounded experience assistant with prompt chips, citations, and fully local retrieval
+- Command palette with Ctrl/Cmd + K, project navigation, resume download, email copy, and theme controls
+- Three technical engineering notes covering data modeling, agent checkpoints, and background file processing
 - Live GitHub contribution graph with an unavailable-data fallback
 - Interactive 60-second project brief with tailored recommendations
 - Contact form handoff that prefills the visitor's brief without sending it automatically
@@ -75,11 +79,15 @@ Set `GITHUB_TOKEN` when running `update-stats` locally to use GitHub's authentic
 ├── scripts/
 │   └── update-project-stats.mjs
 ├── src/
+│   ├── architecture.ts        Clickable project architecture nodes
+│   ├── command-palette.ts     Keyboard navigation and portfolio actions
+│   ├── experience-assistant.ts Local source retrieval and cited answers
 │   ├── main.ts                Navigation, theme, contact form, and page behavior
 │   ├── project-brief.ts       Interactive client brief generator
 │   ├── project-stats.ts       GitHub repository statistics and fallback state
 │   ├── project-timelines.ts   On-demand GitHub commit histories
 │   ├── contributions.ts       GitHub contribution graph
+│   ├── interactive.css        Assistant, diagrams, notes, and command palette
 │   └── style.css              Themes, components, and responsive layouts
 ├── render.yaml                Render static-site configuration
 └── package.json               Scripts and development dependencies
@@ -89,8 +97,10 @@ Set `GITHUB_TOKEN` when running `update-stats` locally to use GitHub's authentic
 
 - **Projects and general copy:** Edit `index.html`.
 - **Project brief recommendations:** Edit the content maps in `src/project-brief.ts`.
+- **Experience assistant:** Update the sourced knowledge entries in `src/experience-assistant.ts`. Keep answers tied to public resume or project sources.
+- **Architecture and trade-offs:** Edit the project details in `index.html`; node behavior is in `src/architecture.ts`.
 - **Commit timelines and project stats:** Add a `data-repository="owner/repository"` attribute to a project's `.project-timeline` element. Omit it for private repositories. Run `npm run update-stats` after adding a public repository.
-- **Theme, layout, or components:** Edit `src/style.css`.
+- **Theme, layout, or components:** Edit `src/style.css` and `src/interactive.css`.
 
 ### Replace the resume
 
@@ -122,5 +132,6 @@ No environment variables are required for the static site.
 - Public project cards load the checked-in `project-stats.json` file, so visitors do not make repository-stat requests to GitHub.
 - Public project timelines request commits directly from the GitHub REST API when a visitor opens a timeline.
 - The contribution graph uses the public `github-contributions-api.jogruber.de` feed.
+- Experience-assistant queries and answers stay in the browser. It uses local keyword retrieval over curated public sources, not an external AI model.
 - Project brief selections remain in the browser. Choosing **Use this brief** only fills the existing contact form.
 - Contact actions open the visitor's email application; the site does not store or send form submissions itself.
