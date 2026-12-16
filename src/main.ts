@@ -1,4 +1,5 @@
 import { initializeArchitecture } from './architecture';
+import { initializeCinematicExperience } from './cinematic';
 import { initializeCommandPalette } from './command-palette';
 import { loadContributions } from './contributions';
 import { initializeExperienceAssistant } from './experience-assistant';
@@ -202,3 +203,4 @@ initializeCommandPalette();
 initializeExperienceAssistant();
 initializeProjectTimelines();
 initializeProjectBrief();
+initializeCinematicExperience();

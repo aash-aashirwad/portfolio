@@ -9,11 +9,28 @@ export const initializeCommandPalette = (): void => {
   const items = Array.from(dialog.querySelectorAll<HTMLButtonElement>('[data-command]'));
   let activeItem: HTMLButtonElement | null = null;
 
+  input.setAttribute('role', 'combobox');
+  input.setAttribute('aria-autocomplete', 'list');
+  input.setAttribute('aria-controls', 'command-list');
+  input.setAttribute('aria-expanded', 'false');
+  dialog.querySelector('#command-list')?.setAttribute('role', 'listbox');
+  items.forEach((item, index) => {
+    item.id = `command-option-${index}`;
+    item.setAttribute('role', 'option');
+    item.setAttribute('aria-selected', 'false');
+  });
+
   const visibleItems = (): HTMLButtonElement[] => items.filter((item) => !item.hidden);
 
   const setActive = (item: HTMLButtonElement | null): void => {
-    items.forEach((candidate) => candidate.classList.toggle('is-active', candidate === item));
+    items.forEach((candidate) => {
+      const isActive = candidate === item;
+      candidate.classList.toggle('is-active', isActive);
+      candidate.setAttribute('aria-selected', String(isActive));
+    });
     activeItem = item;
+    if (item) input.setAttribute('aria-activedescendant', item.id);
+    else input.removeAttribute('aria-activedescendant');
     item?.scrollIntoView({ block: 'nearest' });
   };
 
@@ -32,6 +49,7 @@ export const initializeCommandPalette = (): void => {
     input.value = '';
     filterItems();
     dialog.showModal();
+    input.setAttribute('aria-expanded', 'true');
     input.focus();
   };
 
@@ -100,6 +118,8 @@ export const initializeCommandPalette = (): void => {
     item.addEventListener('pointermove', () => setActive(item));
     item.addEventListener('click', () => runCommand(item));
   });
+
+  dialog.addEventListener('close', () => input.setAttribute('aria-expanded', 'false'));
 
   dialog.addEventListener('click', (event) => {
     if (event.target !== dialog) return;

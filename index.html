@@ -8,6 +8,9 @@
   <meta property="og:title" content="Ashirbad Mishra — Full-Stack & Agentic Engineering">
   <meta property="og:description" content="Full-stack products, security tools, and intelligent systems. Explore selected work by Ashirbad Mishra.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ashirbad-mishra-portfolio.onrender.com/">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://ashirbad-mishra-portfolio.onrender.com/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <title>Ashirbad Mishra — Full-Stack & Agentic Engineering</title>
   <script>
@@ -22,9 +25,12 @@
   </script>
   <link rel="stylesheet" href="/src/style.css">
   <link rel="stylesheet" href="/src/interactive.css">
+  <link rel="stylesheet" href="/src/cinematic.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
+  <div class="pointer-aura" data-pointer-aura aria-hidden="true"></div>
 
   <header class="site-header" id="site-header">
     <div class="container nav-wrap">
@@ -72,10 +78,11 @@
 
   <main id="main-content">
     <div class="container hero" id="top">
+      <canvas class="hero-canvas" data-neural-canvas aria-hidden="true"></canvas>
       <div class="hero-copy">
         <p class="availability mono"><span class="status-dot" aria-hidden="true"></span>Available for freelance &amp; contract work</p>
         <p class="hero-kicker mono">Ashirbad Mishra / Full-Stack Developer &amp; Agentic AI Engineer</p>
-        <h1>I build digital products <span class="hero-title-accent">&amp; intelligent systems.</span></h1>
+        <h1><span class="hero-title-line">I build digital products</span> <span class="hero-title-accent hero-title-line">&amp; intelligent systems.</span></h1>
         <p class="hero-bio">3rd-year CSE student at <strong>VIT-AP</strong>, turning ideas into production-style web apps and exploring AI agents with function calling, LangGraph, and memory-driven workflows.</p>
 
         <div class="hero-actions">
@@ -114,10 +121,16 @@
           <span class="meta-separator" aria-hidden="true">/</span>
           <span>INDIA · UTC+5:30</span>
         </div>
+        <div class="hero-capabilities" aria-label="Engineering specialties">
+          <span><b>01</b> Full-stack systems</span>
+          <span><b>02</b> Agentic workflows</span>
+          <span><b>03</b> Cloud-native tools</span>
+        </div>
       </div>
 
       <div class="hero-visual" aria-label="Current development focus">
-        <div class="code-window">
+        <div class="agent-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="code-window" data-tilt>
           <div class="window-bar" aria-hidden="true">
             <span class="window-dot"></span><span class="window-dot"></span><span class="window-dot"></span>
             <span class="window-title mono">current_focus.ts</span>
@@ -137,6 +150,10 @@
   ],
   openTo: <span class="code-string">"meaningful work"</span>
 };</code></pre>
+          <div class="terminal-strip mono" aria-hidden="true">
+            <span><i></i> PORTFOLIO_RUNTIME</span>
+            <span data-hero-status>03 PROJECTS INDEXED</span>
+          </div>
         </div>
         <div class="focus-note">
           <p class="focus-note-label mono">Currently in the lab</p>
@@ -144,6 +161,17 @@
         </div>
       </div>
       <span class="hero-index mono" aria-hidden="true">Scroll to explore</span>
+    </div>
+
+    <div class="tech-stream" role="group" aria-label="Core technology stack">
+      <div class="tech-stream-track">
+        <div class="tech-stream-group">
+          <span>Next.js</span><span>TypeScript</span><span>LangGraph</span><span>Go</span><span>PostgreSQL</span><span>Redis</span><span>FastAPI</span><span>S3 / MinIO</span>
+        </div>
+        <div class="tech-stream-group" aria-hidden="true">
+          <span>Next.js</span><span>TypeScript</span><span>LangGraph</span><span>Go</span><span>PostgreSQL</span><span>Redis</span><span>FastAPI</span><span>S3 / MinIO</span>
+        </div>
+      </div>
     </div>
 
     <section class="section" id="work" aria-labelledby="work-title">
@@ -157,12 +185,24 @@
         </div>
 
         <div class="projects-grid">
-          <article class="project-card featured reveal" id="project-lims">
+          <article class="project-card featured reveal" id="project-lims" data-tilt>
             <div class="project-top">
               <span class="project-number mono">PROJECT / 01</span>
               <span class="project-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"></ellipse><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"></path></svg>
               </span>
+            </div>
+            <div class="project-visual project-visual-lims" aria-hidden="true">
+              <div class="visual-chrome mono"><span>LAB / REQUEST PIPELINE</span><span class="visual-live">SYSTEM MAP</span></div>
+              <div class="lims-dashboard">
+                <div class="lims-sidebar"><i></i><i></i><i></i></div>
+                <div class="lims-content">
+                  <div class="lims-metrics"><span><b>AUTH</b>PROTECTED</span><span><b>QUEUE</b>DURABLE</span><span><b>FILES</b>ISOLATED</span></div>
+                  <div class="lims-row"><i></i><span>Authenticated request</span><b>ACCEPTED</b></div>
+                  <div class="lims-row"><i></i><span>Relational transaction</span><b>COMMITTED</b></div>
+                  <div class="lims-row"><i></i><span>Background file job</span><b>PROCESSING</b></div>
+                </div>
+              </div>
             </div>
             <p class="project-type mono">Production-style collaboration</p>
             <h3>LIMS — Laboratory Information Management System</h3>
@@ -207,19 +247,31 @@
             </div>
           </article>
 
-          <article class="project-card reveal reveal-delay" id="project-loopgate">
+          <article class="project-card reveal reveal-delay" id="project-loopgate" data-tilt>
             <div class="project-top">
               <span class="project-number mono">PROJECT / 02</span>
               <span class="project-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"></circle><circle cx="19" cy="6" r="2"></circle><circle cx="12" cy="18" r="2"></circle><path d="M7 6h10M6.5 7.5l4.2 8.7M17.5 7.5l-4.2 8.7"></path></svg>
               </span>
             </div>
+            <div class="project-visual project-visual-loopgate" aria-hidden="true">
+              <div class="visual-chrome mono"><span>AGENT / CHECKPOINTED RUN</span><span class="visual-live">AWAITING INPUT</span></div>
+              <div class="agent-map">
+                <div class="agent-nodes">
+                  <span class="agent-node"><i>01</i>PLAN</span>
+                  <span class="agent-node"><i>02</i>SEARCH</span>
+                  <span class="agent-node"><i>03</i>REVIEW</span>
+                  <span class="agent-node"><i>04</i>APPROVE</span>
+                </div>
+                <div class="agent-signal"><span>STATE → SQLITE</span><b>HUMAN IN THE LOOP</b></div>
+              </div>
+            </div>
             <p class="project-type mono">Agentic AI / Human-in-the-loop</p>
             <h3>LoopGate</h3>
             <p class="project-description">A stateful multi-agent research pipeline that plans searches, reviews evidence, and compiles cited digests. LangGraph checkpoints pause each run for approval through Telegram, with SQLite persistence, a FastAPI gateway, and OpenAI or local Ollama integration.</p>
-            <details class="project-timeline">
-              <summary><span>Project timeline</span><span class="timeline-summary-meta">Private repository <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></span></summary>
-              <div class="timeline-content"><p>This project’s commit history is available to repository members.</p><ol class="timeline-list"><li class="timeline-message">Sign in to GitHub with repository access to view its activity.</li></ol></div>
+            <details class="project-timeline" data-repository="aash-aashirwad/loopgate">
+              <summary><span>Project timeline</span><span class="timeline-summary-meta">Latest public commits <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></span></summary>
+              <div class="timeline-content"><p>Recent activity from the public LoopGate repository.</p><ol class="timeline-list"><li class="timeline-message">Open this section to load the latest public commits.</li></ol></div>
             </details>
             <details class="project-engineering">
               <summary><span>Interactive architecture</span><span class="engineering-summary-meta">Select a node</span></summary>
@@ -257,12 +309,24 @@
             </div>
           </article>
 
-          <article class="project-card reveal" id="project-docpulse">
+          <article class="project-card reveal" id="project-docpulse" data-tilt>
             <div class="project-top">
               <span class="project-number mono">PROJECT / 03</span>
               <span class="project-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"></path><path d="M14 2v6h6M7 15h3l2-4 2 7 2-3h1"></path></svg>
               </span>
+            </div>
+            <div class="project-visual project-visual-docpulse" aria-hidden="true">
+              <div class="visual-chrome mono"><span>DOCS / ASYNC WORKLOAD</span><span class="visual-live">DIRECT TO S3</span></div>
+              <div class="doc-dashboard">
+                <div class="doc-file">
+                  <span class="doc-file-icon">PDF</span>
+                  <span><strong>Signed upload</strong><small>CLIENT → OBJECT STORAGE</small></span>
+                  <b>SYNCING</b>
+                </div>
+                <div class="doc-progress"><span></span></div>
+                <div class="doc-queue"><span>OCR</span><span>PREVIEW</span><span>AUDIT EXPORT</span></div>
+              </div>
             </div>
             <p class="project-type mono">Cloud-native document management</p>
             <h3>DocPulse</h3>
