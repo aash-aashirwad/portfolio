@@ -25,28 +25,35 @@
   </script>
   <link rel="stylesheet" href="/src/style.css">
   <link rel="stylesheet" href="/src/interactive.css">
-  <link rel="stylesheet" href="/src/cinematic.css">
+  <link rel="stylesheet" href="/src/pixel.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
   <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
-  <div class="pointer-aura" data-pointer-aura aria-hidden="true"></div>
 
   <header class="site-header" id="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="#top" aria-label="Ashirbad Mishra, back to top">
         <span class="brand-mark mono">AM</span>
-        <span class="brand-name">Ashirbad Mishra</span>
+        <span class="brand-name">Ashirbad<br> Mishra</span>
       </a>
 
       <div class="nav-actions">
         <nav class="nav-links" id="nav-links" aria-label="Main navigation">
           <a class="nav-link" href="#work">Work</a>
+          <a class="nav-link" href="#agentic">Agentic</a>
+          <a class="nav-link" href="#skills">Stack</a>
           <a class="nav-link" href="#assistant">Assistant</a>
           <a class="nav-link" href="#notes">Notes</a>
-          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#brief">Brief</a>
           <a class="nav-link" href="#contact">Contact</a>
         </nav>
+
+        <div class="pixel-companion">
+          <button type="button" data-companion aria-label="Ask Bit for a portfolio note"></button>
+          <span>BIT<br>PORTFOLIO GUIDE</span>
+          <p data-companion-message role="status">Three systems. Real trade-offs. Open a project and inspect the architecture.</p>
+        </div>
 
         <button class="command-trigger" id="command-trigger" type="button" aria-label="Open quick navigation" aria-haspopup="dialog" title="Quick navigation (Ctrl or Command + K)">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
@@ -76,13 +83,31 @@
     </div>
   </header>
 
+  <aside class="utility-rail" aria-label="Social links and local information">
+    <p class="rail-label">Socials</p>
+    <div class="rail-socials">
+      <a href="https://github.com/aash-aashirwad" target="_blank" rel="noopener noreferrer"><span>GitHub<small>@aash-aashirwad</small></span></a>
+      <a href="https://www.linkedin.com/in/ashirbad-mishra-101821216/" target="_blank" rel="noopener noreferrer"><span>LinkedIn<small>Ashirbad Mishra</small></span></a>
+      <a href="mailto:ashirbadmishra722@gmail.com"><span>Email<small>ashirbadmishra722@gmail.com</small></span></a>
+    </div>
+    <div class="rail-time">
+      <p class="rail-label">Local time</p>
+      <time id="rail-time">--:--:--</time>
+      <span>IST · INDIA · UTC+5:30</span>
+    </div>
+    <div class="rail-resume">
+      <a class="button" href="/Ashirbad-Mishra-Resume.pdf" download="Ashirbad-Mishra-Resume.pdf">Resume PDF ↓</a>
+    </div>
+    <p class="rail-status"><strong>Available</strong> for freelance projects, contract work, and thoughtful collaborations.</p>
+    <div class="rail-terrain" aria-hidden="true"></div>
+  </aside>
+
   <main id="main-content">
     <div class="container hero" id="top">
-      <canvas class="hero-canvas" data-neural-canvas aria-hidden="true"></canvas>
       <div class="hero-copy">
         <p class="availability mono"><span class="status-dot" aria-hidden="true"></span>Available for freelance &amp; contract work</p>
-        <p class="hero-kicker mono">Ashirbad Mishra / Full-Stack Developer &amp; Agentic AI Engineer</p>
-        <h1><span class="hero-title-line">I build digital products</span> <span class="hero-title-accent hero-title-line">&amp; intelligent systems.</span></h1>
+        <h1><span class="hero-title-line">Ashirbad</span> <span class="hero-title-accent hero-title-line">Mishra</span></h1>
+        <p class="hero-kicker mono">Full-stack developer. Agentic systems at heart.</p>
         <p class="hero-bio">3rd-year CSE student at <strong>VIT-AP</strong>, turning ideas into production-style web apps and exploring AI agents with function calling, LangGraph, and memory-driven workflows.</p>
 
         <div class="hero-actions">
@@ -128,81 +153,25 @@
         </div>
       </div>
 
-      <div class="hero-visual" aria-label="Current development focus">
-        <div class="agent-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
-        <div class="code-window" data-tilt>
-          <div class="window-bar" aria-hidden="true">
-            <span class="window-dot"></span><span class="window-dot"></span><span class="window-dot"></span>
-            <span class="window-title mono">current_focus.ts</span>
-          </div>
-          <pre class="code-content" aria-label="Code describing Ashirbad's current focus"><code><span class="code-comment">// Building, learning, iterating.</span>
-<span class="code-keyword">const</span> <span class="code-property">developer</span> = {
-  name: <span class="code-string">"Ashirbad Mishra"</span>,
-  base: <span class="code-string">"VIT-AP"</span>,
-  stack: [
-    <span class="code-string">"Next.js"</span>,
-    <span class="code-string">"PostgreSQL"</span>,
-    <span class="code-string">"Node.js"</span>
-  ],
-  exploring: [
-    <span class="code-string">"AI agents"</span>,
-    <span class="code-string">"LangGraph"</span>
-  ],
-  openTo: <span class="code-string">"meaningful work"</span>
-};</code></pre>
-          <div class="terminal-strip mono" aria-hidden="true">
-            <span><i></i> PORTFOLIO_RUNTIME</span>
-            <span data-hero-status>03 PROJECTS INDEXED</span>
-          </div>
-        </div>
-        <div class="focus-note">
-          <p class="focus-note-label mono">Currently in the lab</p>
-          <p>Agentic workflows &amp; LLM tools</p>
-        </div>
-      </div>
-      <span class="hero-index mono" aria-hidden="true">Scroll to explore</span>
-    </div>
-
-    <div class="tech-stream" role="group" aria-label="Core technology stack">
-      <div class="tech-stream-track">
-        <div class="tech-stream-group">
-          <span>Next.js</span><span>TypeScript</span><span>LangGraph</span><span>Go</span><span>PostgreSQL</span><span>Redis</span><span>FastAPI</span><span>S3 / MinIO</span>
-        </div>
-        <div class="tech-stream-group" aria-hidden="true">
-          <span>Next.js</span><span>TypeScript</span><span>LangGraph</span><span>Go</span><span>PostgreSQL</span><span>Redis</span><span>FastAPI</span><span>S3 / MinIO</span>
-        </div>
-      </div>
     </div>
 
     <section class="section" id="work" aria-labelledby="work-title">
       <div class="container">
         <div class="section-heading reveal">
           <div>
-            <p class="section-label mono"><span>01</span> Selected work</p>
+            <p class="section-label mono" data-index="01"><span>01</span> Selected work</p>
             <h2 id="work-title">Things I've helped build.</h2>
           </div>
           <p class="section-intro">From production-style data systems to agentic workflows and cloud-native tools—each project is a chance to solve a real problem well.</p>
         </div>
 
         <div class="projects-grid">
-          <article class="project-card featured reveal" id="project-lims" data-tilt>
+          <article class="project-card featured reveal" id="project-lims">
             <div class="project-top">
               <span class="project-number mono">PROJECT / 01</span>
               <span class="project-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"></ellipse><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"></path></svg>
               </span>
-            </div>
-            <div class="project-visual project-visual-lims" aria-hidden="true">
-              <div class="visual-chrome mono"><span>LAB / REQUEST PIPELINE</span><span class="visual-live">SYSTEM MAP</span></div>
-              <div class="lims-dashboard">
-                <div class="lims-sidebar"><i></i><i></i><i></i></div>
-                <div class="lims-content">
-                  <div class="lims-metrics"><span><b>AUTH</b>PROTECTED</span><span><b>QUEUE</b>DURABLE</span><span><b>FILES</b>ISOLATED</span></div>
-                  <div class="lims-row"><i></i><span>Authenticated request</span><b>ACCEPTED</b></div>
-                  <div class="lims-row"><i></i><span>Relational transaction</span><b>COMMITTED</b></div>
-                  <div class="lims-row"><i></i><span>Background file job</span><b>PROCESSING</b></div>
-                </div>
-              </div>
             </div>
             <p class="project-type mono">Production-style collaboration</p>
             <h3>LIMS — Laboratory Information Management System</h3>
@@ -247,24 +216,12 @@
             </div>
           </article>
 
-          <article class="project-card reveal reveal-delay" id="project-loopgate" data-tilt>
+          <article class="project-card reveal reveal-delay" id="project-loopgate">
             <div class="project-top">
               <span class="project-number mono">PROJECT / 02</span>
               <span class="project-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"></circle><circle cx="19" cy="6" r="2"></circle><circle cx="12" cy="18" r="2"></circle><path d="M7 6h10M6.5 7.5l4.2 8.7M17.5 7.5l-4.2 8.7"></path></svg>
               </span>
-            </div>
-            <div class="project-visual project-visual-loopgate" aria-hidden="true">
-              <div class="visual-chrome mono"><span>AGENT / CHECKPOINTED RUN</span><span class="visual-live">AWAITING INPUT</span></div>
-              <div class="agent-map">
-                <div class="agent-nodes">
-                  <span class="agent-node"><i>01</i>PLAN</span>
-                  <span class="agent-node"><i>02</i>SEARCH</span>
-                  <span class="agent-node"><i>03</i>REVIEW</span>
-                  <span class="agent-node"><i>04</i>APPROVE</span>
-                </div>
-                <div class="agent-signal"><span>STATE → SQLITE</span><b>HUMAN IN THE LOOP</b></div>
-              </div>
             </div>
             <p class="project-type mono">Agentic AI / Human-in-the-loop</p>
             <h3>LoopGate</h3>
@@ -309,24 +266,12 @@
             </div>
           </article>
 
-          <article class="project-card reveal" id="project-docpulse" data-tilt>
+          <article class="project-card reveal" id="project-docpulse">
             <div class="project-top">
               <span class="project-number mono">PROJECT / 03</span>
               <span class="project-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"></path><path d="M14 2v6h6M7 15h3l2-4 2 7 2-3h1"></path></svg>
               </span>
-            </div>
-            <div class="project-visual project-visual-docpulse" aria-hidden="true">
-              <div class="visual-chrome mono"><span>DOCS / ASYNC WORKLOAD</span><span class="visual-live">DIRECT TO S3</span></div>
-              <div class="doc-dashboard">
-                <div class="doc-file">
-                  <span class="doc-file-icon">PDF</span>
-                  <span><strong>Signed upload</strong><small>CLIENT → OBJECT STORAGE</small></span>
-                  <b>SYNCING</b>
-                </div>
-                <div class="doc-progress"><span></span></div>
-                <div class="doc-queue"><span>OCR</span><span>PREVIEW</span><span>AUDIT EXPORT</span></div>
-              </div>
             </div>
             <p class="project-type mono">Cloud-native document management</p>
             <h3>DocPulse</h3>
@@ -380,7 +325,7 @@
       <div class="container">
         <div class="section-heading reveal">
           <div>
-            <p class="section-label mono"><span>02</span> Agentic engineering</p>
+            <p class="section-label mono" data-index="02"><span>02</span> Agentic engineering</p>
             <h2 id="agentic-title">Beyond prompts.<br>Into systems.</h2>
           </div>
           <p class="section-intro">Exploring how language models can reason through tasks, use tools reliably, and retain useful context across a workflow.</p>
@@ -421,7 +366,7 @@
       <div class="container">
         <div class="section-heading reveal">
           <div>
-            <p class="section-label mono"><span>03</span> Toolkit</p>
+            <p class="section-label mono" data-index="03"><span>03</span> Toolkit</p>
             <h2 id="skills-title">What I work with.</h2>
           </div>
           <p class="section-intro">A practical toolkit for taking ideas from interface to infrastructure, with a growing specialization in applied AI.</p>
@@ -529,7 +474,7 @@
       <div class="container">
         <div class="section-heading reveal">
           <div>
-            <p class="section-label mono"><span>04</span> Experience assistant</p>
+            <p class="section-label mono" data-index="04"><span>04</span> Experience assistant</p>
             <h2 id="assistant-title">Ask the work.<br>Check the source.</h2>
           </div>
           <p class="section-intro">Get focused answers assembled only from the resume, project architecture, and engineering notes—with citations and no external AI request.</p>
@@ -566,7 +511,7 @@
       <div class="container">
         <div class="section-heading reveal">
           <div>
-            <p class="section-label mono"><span>05</span> Engineering notes</p>
+            <p class="section-label mono" data-index="05"><span>05</span> Engineering notes</p>
             <h2 id="notes-title">Decisions,<br>not just demos.</h2>
           </div>
           <p class="section-intro">Short technical write-ups about the constraints and design choices behind the projects.</p>
@@ -631,7 +576,7 @@
       <div class="container">
         <div class="section-heading reveal">
           <div>
-            <p class="section-label mono"><span>06</span> Project brief</p>
+            <p class="section-label mono" data-index="06"><span>06</span> Project brief</p>
             <h2 id="brief-section-title">Your idea.<br>A clear first step.</h2>
           </div>
           <p class="section-intro">Turn a rough idea into a practical starting point in 60 seconds. Pick what fits and get a focused brief you can send straight to me.</p>

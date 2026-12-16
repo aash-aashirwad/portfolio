@@ -6,7 +6,7 @@ A responsive developer portfolio built with TypeScript, Vite, semantic HTML, and
 
 ## Features
 
-- Cinematic neural hero, animated project visualizations, pointer-reactive cards, and scroll progress
+- Pixel-inspired three-rail desktop layout, compact mobile navigation, and an interactive portfolio companion
 - Three selected projects with repository links and technology tags
 - On-demand GitHub commit timelines for public repositories
 - Automatically refreshed GitHub stars, forks, and last-update dates for public projects
@@ -81,8 +81,8 @@ Set `GITHUB_TOKEN` when running `update-stats` locally to use GitHub's authentic
 │   └── update-project-stats.mjs
 ├── src/
 │   ├── architecture.ts        Clickable project architecture nodes
-│   ├── cinematic.ts           Neural canvas, pointer effects, and scroll progress
-│   ├── cinematic.css          Cinematic hero and animated project visuals
+│   ├── pixel.ts               Portfolio companion and scroll progress
+│   ├── pixel.css              Pixel typography, navigation rails, and responsive layout
 │   ├── command-palette.ts     Keyboard navigation and portfolio actions
 │   ├── experience-assistant.ts Local source retrieval and cited answers
 │   ├── main.ts                Navigation, theme, contact form, and page behavior

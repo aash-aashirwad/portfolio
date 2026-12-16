@@ -1,5 +1,5 @@
 import { initializeArchitecture } from './architecture';
-import { initializeCinematicExperience } from './cinematic';
+import { initializePixelExperience } from './pixel';
 import { initializeCommandPalette } from './command-palette';
 import { loadContributions } from './contributions';
 import { initializeExperienceAssistant } from './experience-assistant';
@@ -32,7 +32,7 @@ const updateThemeControl = (): void => {
   const label = `Switch to ${nextTheme} mode`;
   themeToggle.setAttribute('aria-label', label);
   themeToggle.setAttribute('title', label);
-  themeColor.setAttribute('content', isDark ? '#0b100d' : '#f5f5f0');
+  themeColor.setAttribute('content', isDark ? '#131211' : '#f2efe7');
 };
 
 updateThemeControl();
@@ -162,6 +162,7 @@ copyButton.addEventListener('click', async () => {
 getElement<HTMLSpanElement>('current-year').textContent = String(new Date().getFullYear());
 
 const localTime = getElement<HTMLTimeElement>('local-time');
+const railTime = document.getElementById('rail-time');
 const timeFormatter = new Intl.DateTimeFormat('en-IN', {
   timeZone: 'Asia/Kolkata',
   hour: '2-digit',
@@ -174,6 +175,10 @@ const updateLocalTime = (): void => {
   const now = new Date();
   localTime.textContent = `${timeFormatter.format(now)} IST`;
   localTime.dateTime = now.toISOString();
+  if (railTime instanceof HTMLTimeElement) {
+    railTime.textContent = timeFormatter.format(now);
+    railTime.dateTime = now.toISOString();
+  }
 };
 
 updateLocalTime();
@@ -203,4 +208,4 @@ initializeCommandPalette();
 initializeExperienceAssistant();
 initializeProjectTimelines();
 initializeProjectBrief();
-initializeCinematicExperience();
+initializePixelExperience();
