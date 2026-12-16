@@ -7,15 +7,15 @@
       --text: #f0f5f1;
       --muted: #a1aea5;
       --faint: #718078;
-      --accent: #9ce6b9;
-      --accent-strong: #72d79b;
-      --accent-text: #0a2415;
-      --accent-soft: rgba(156, 230, 185, 0.1);
+      --accent: #8fb8ff;
+      --accent-strong: #6397f5;
+      --accent-text: #071a36;
+      --accent-soft: rgba(143, 184, 255, 0.1);
       --border: #29342c;
       --border-strong: #3a493e;
       --header-bg: rgba(11, 16, 13, 0.82);
       --shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
-      --grid-line: rgba(156, 230, 185, 0.055);
+      --grid-line: rgba(143, 184, 255, 0.055);
       --max-width: 1160px;
     }
 
@@ -28,15 +28,15 @@
       --text: #18211b;
       --muted: #59675e;
       --faint: #657067;
-      --accent: #116b47;
-      --accent-strong: #0b593b;
+      --accent: #245fc7;
+      --accent-strong: #184baa;
       --accent-text: #ffffff;
-      --accent-soft: rgba(17, 107, 71, 0.08);
+      --accent-soft: rgba(36, 95, 199, 0.08);
       --border: #d8ddd5;
       --border-strong: #b9c4ba;
       --header-bg: rgba(245, 245, 240, 0.86);
       --shadow: 0 24px 70px rgba(31, 48, 36, 0.1);
-      --grid-line: rgba(17, 107, 71, 0.055);
+      --grid-line: rgba(36, 95, 199, 0.055);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -918,7 +918,7 @@
 
     .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .contact-card .button { border-color: var(--accent-text); background: var(--accent-text); color: var(--accent); }
-    :root[data-theme="light"] .contact-card .button { color: #116b47; }
+    :root[data-theme="light"] .contact-card .button { color: #245fc7; }
     .contact-card .button-secondary { background: transparent; color: var(--accent-text); opacity: 0.9; }
     :root[data-theme="light"] .contact-card .button-secondary { color: var(--accent-text); }
     .contact-card .button:hover { transform: translateY(-2px); opacity: 1; }

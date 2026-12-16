@@ -43,6 +43,7 @@
           <a class="nav-link" href="#work">Work</a>
           <a class="nav-link" href="#agentic">Agentic</a>
           <a class="nav-link" href="#skills">Stack</a>
+          <a class="nav-link" href="#automation">Automation</a>
           <a class="nav-link" href="#assistant">Assistant</a>
           <a class="nav-link" href="#notes">Notes</a>
           <a class="nav-link" href="#brief">Brief</a>
@@ -470,11 +471,64 @@
       </div>
     </section>
 
+    <section class="section" id="automation" aria-labelledby="automation-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-label mono" data-index="04"><span>04</span> Automation</p>
+            <h2 id="automation-title">Always current.<br>No manual busywork.</h2>
+          </div>
+          <p class="section-intro">Live public activity, scheduled repository stats, and automatic deployment checks keep this portfolio working in the background.</p>
+        </div>
+
+        <div class="automation-grid">
+          <article class="automation-live reveal">
+            <div class="automation-card-top mono">
+              <span>LIVE / GITHUB ACTIVITY</span>
+              <span class="automation-state" data-activity-state role="status">SYNCING</span>
+            </div>
+            <div class="automation-event" data-activity-content aria-busy="true">
+              <p class="automation-event-kind mono" data-activity-kind>CONNECTING TO GITHUB</p>
+              <h3 data-activity-title>Checking public activity…</h3>
+              <p data-activity-detail>Looking for the latest public repository event.</p>
+              <a class="repo-link" data-activity-link href="https://github.com/aash-aashirwad" target="_blank" rel="noopener noreferrer">Open GitHub profile ↗</a>
+            </div>
+            <div class="automation-card-footer">
+              <time data-activity-time>Automatic refresh every five minutes</time>
+              <button type="button" data-activity-refresh aria-label="Refresh public GitHub activity">Refresh ↻</button>
+            </div>
+          </article>
+
+          <div class="automation-workflows">
+            <article class="automation-workflow reveal">
+              <p class="mono">01 / REPOSITORY STATS</p>
+              <h3>Daily data sync.</h3>
+              <p>GitHub Actions refreshes public stars, forks, and update dates, then commits only changed data.</p>
+              <small>SCHEDULED · 02:17 UTC</small>
+            </article>
+            <article class="automation-workflow reveal">
+              <p class="mono">02 / CI + DEPLOYMENT</p>
+              <h3>Push to production.</h3>
+              <p>Every main-branch push runs TypeScript checks and the production build before Render deploys the site.</p>
+              <small>ON PUSH · MAIN</small>
+            </article>
+            <article class="automation-workflow reveal">
+              <p class="mono">03 / LOCAL AUTOMATION</p>
+              <h3>A brief that builds itself.</h3>
+              <p>Three project choices generate a tailored starting point and prefill the contact draft without sending your data anywhere.</p>
+              <a href="#brief">Run the brief builder →</a>
+            </article>
+          </div>
+        </div>
+        <p class="automation-privacy">Public GitHub events are cached in your browser to reduce API requests. No token or account access is required.</p>
+      </div>
+    </section>
+
     <section class="section" id="assistant" aria-labelledby="assistant-title">
       <div class="container">
         <div class="section-heading reveal">
           <div>
-            <p class="section-label mono" data-index="04"><span>04</span> Experience assistant</p>
+            <p class="section-label mono" data-index="05"><span>05</span> Experience assistant</p>
             <h2 id="assistant-title">Ask the work.<br>Check the source.</h2>
           </div>
           <p class="section-intro">Get focused answers assembled only from the resume, project architecture, and engineering notes—with citations and no external AI request.</p>
@@ -511,7 +565,7 @@
       <div class="container">
         <div class="section-heading reveal">
           <div>
-            <p class="section-label mono" data-index="05"><span>05</span> Engineering notes</p>
+            <p class="section-label mono" data-index="06"><span>06</span> Engineering notes</p>
             <h2 id="notes-title">Decisions,<br>not just demos.</h2>
           </div>
           <p class="section-intro">Short technical write-ups about the constraints and design choices behind the projects.</p>
@@ -576,7 +630,7 @@
       <div class="container">
         <div class="section-heading reveal">
           <div>
-            <p class="section-label mono" data-index="06"><span>06</span> Project brief</p>
+            <p class="section-label mono" data-index="07"><span>07</span> Project brief</p>
             <h2 id="brief-section-title">Your idea.<br>A clear first step.</h2>
           </div>
           <p class="section-intro">Turn a rough idea into a practical starting point in 60 seconds. Pick what fits and get a focused brief you can send straight to me.</p>
@@ -649,7 +703,7 @@
         <div class="contact-card reveal">
           <div class="contact-layout">
             <div class="contact-copy">
-              <p class="section-label mono">07 / Get in touch</p>
+              <p class="section-label mono">08 / Get in touch</p>
               <h2 id="contact-title">Have an idea?<br>Let's build it well.</h2>
               <p>I'm open to freelance projects, contract work, and thoughtful collaborations. Tell me what you're working on and let's see how I can help.</p>
               <div class="contact-actions">
@@ -731,6 +785,9 @@
       </button>
       <button class="command-item" type="button" data-command="navigate" data-target="#skills" data-keywords="skills stack tools contributions github">
         <span><strong>Skills &amp; GitHub activity</strong><small>Explore the technical toolkit</small></span><kbd class="mono">Section</kbd>
+      </button>
+      <button class="command-item" type="button" data-command="navigate" data-target="#automation" data-keywords="automation live github activity sync deploy workflows">
+        <span><strong>Automation</strong><small>Live activity and background workflows</small></span><kbd class="mono">Section</kbd>
       </button>
       <button class="command-item" type="button" data-command="navigate" data-target="#brief" data-keywords="project brief idea estimate recommendation">
         <span><strong>Project brief</strong><small>Turn an idea into a starting point</small></span><kbd class="mono">Section</kbd>
